@@ -1,0 +1,10 @@
+month,region,department,revenue,expenses,employees
+Jan,West,Sales,120000,90000,12
+Feb,West,Sales,135000,95000,12
+Mar,West,Sales,150000,100000,14
+Jan,East,Marketing,100000,85000,10
+Feb,East,Marketing,110000,88000,10
+Mar,East,Marketing,125000,90000,11
+Jan,North,Operations,90000,70000,15
+Feb,North,Operations,95000,72000,15
+Mar,North,Operations,105000,75000,16
